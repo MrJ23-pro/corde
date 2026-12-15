@@ -1,0 +1,3 @@
+"NSDesktopFolderUsageDescription" = "Corde beobachtet den Ordner, in dem macOS deine Bildschirmfotos sichert, um sie an die Leine zu hängen.";
+"NSDocumentsFolderUsageDescription" = "Corde beobachtet den gewählten Ordner, um neue Bildschirmfotos aufzuhängen.";
+"NSDownloadsFolderUsageDescription" = "Corde beobachtet den gewählten Ordner, um neue Bildschirmfotos aufzuhängen.";

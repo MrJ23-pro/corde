@@ -1,0 +1,3 @@
+"NSDesktopFolderUsageDescription" = "Corde controlla la cartella in cui macOS salva le istantanee per appenderle alla corda.";
+"NSDocumentsFolderUsageDescription" = "Corde controlla la cartella scelta per appendere le nuove istantanee.";
+"NSDownloadsFolderUsageDescription" = "Corde controlla la cartella scelta per appendere le nuove istantanee.";

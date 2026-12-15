@@ -1,0 +1,3 @@
+"NSDesktopFolderUsageDescription" = "Corde watches the folder where macOS saves your screenshots so it can hang them on the line.";
+"NSDocumentsFolderUsageDescription" = "Corde watches the folder you chose so it can hang new screenshots on the line.";
+"NSDownloadsFolderUsageDescription" = "Corde watches the folder you chose so it can hang new screenshots on the line.";
